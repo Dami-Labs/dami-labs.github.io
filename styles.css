@@ -478,6 +478,27 @@ button {
   color: var(--paper);
 }
 
+/* Legal pages: one readable column, no display type. */
+.policy { padding-block: clamp(2.5rem, 6vw, 5rem); }
+.policy article { max-width: 46rem; margin-inline: auto; line-height: 1.7; overflow-wrap: break-word; }
+.policy article[lang="ko"] { word-break: keep-all; }
+.policy article + article { margin-top: 5rem; padding-top: 4rem; border-top: 1px solid var(--line); }
+.policy article:target { scroll-margin-top: 1rem; }
+.policy h1, .policy .policy-title { margin: 0 0 1.5rem; font-size: clamp(2rem, 5vw, 3rem); font-weight: 560; letter-spacing: -0.03em; line-height: 1.15; }
+.policy h2:not(.policy-title), .policy h3 { margin: 2.75rem 0 0.75rem; font-size: 1.3rem; font-weight: 620; line-height: 1.35; }
+.policy p, .policy ul { margin: 0 0 1rem; }
+.policy ul { padding-left: 1.25rem; }
+.policy li { margin-bottom: 0.4rem; }
+.policy article a { color: var(--acid); text-decoration: underline; text-underline-offset: 0.2em; }
+.policy mark { color: var(--ink); background: var(--acid); }
+.policy-table { margin: 1.25rem 0; overflow-x: auto; }
+.policy table { width: 100%; min-width: 32rem; border-collapse: collapse; font-size: 0.92rem; line-height: 1.55; }
+.policy th, .policy td { padding: 0.75rem; text-align: left; vertical-align: top; border: 1px solid var(--line); }
+.policy th { background: var(--ink-soft); }
+.policy-languages { display: flex; gap: 1.25rem; color: var(--paper-muted); font-size: 0.82rem; }
+.policy-languages a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.policy-languages a:hover { color: var(--paper); }
+
 .reveal {
   opacity: 1;
 }
@@ -597,6 +618,14 @@ button {
   .principle-card h3 {
     margin-top: 3rem;
   }
+
+  /* Each row reads as a block, so who receives the data is never off the screen. */
+  .policy table { min-width: 0; }
+  .policy table, .policy tbody, .policy tr, .policy td { display: block; }
+  .policy thead { display: none; }
+  .policy tr { margin-bottom: 1rem; border: 1px solid var(--line); }
+  .policy td { border: 0; }
+  .policy td::before { content: attr(data-label); display: block; color: var(--paper-muted); font-size: 0.75rem; font-weight: 700; }
 
   .site-footer {
     align-items: flex-start;
