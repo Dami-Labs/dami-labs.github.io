@@ -71,3 +71,11 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
 } else {
   revealItems.forEach((item) => item.classList.add('is-visible'));
 }
+
+const compare = document.querySelector('.compare');
+if (compare) {
+  const range = compare.querySelector('input');
+  const update = () => compare.style.setProperty('--at', `${range.value}%`);
+  range.addEventListener('input', update);
+  update();
+}

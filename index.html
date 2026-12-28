@@ -5,23 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Dami Labs is an independent technology lab building thoughtful AI systems and digital products."
+      content="Dami Labs makes private software for reading, organizing and writing research: Proof Garden, and the planned Reflow API and Local AI for labs."
     />
     <meta name="theme-color" content="#0b0d10" />
 
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://damilabs.com/" />
-    <meta property="og:title" content="Dami Labs — Building useful intelligence" />
+    <meta property="og:title" content="Dami Labs — Research tools that keep your work yours" />
     <meta
       property="og:description"
-      content="An independent technology lab exploring thoughtful AI systems, intelligent workflows, and practical digital products."
+      content="Dami Labs makes private software for reading, organizing and writing research: Proof Garden, and the planned Reflow API and Local AI for labs."
     />
     <meta property="og:image" content="https://damilabs.com/og.png" />
     <meta name="twitter:card" content="summary_large_image" />
 
-    <title>Dami Labs — Building useful intelligence</title>
+    <title>Dami Labs — Research tools that keep your work yours</title>
     <link rel="canonical" href="https://damilabs.com/" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="home.css" />
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -40,140 +41,107 @@
       </button>
 
       <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#work">Focus</a>
+        <a href="#products">Products</a>
         <a href="#principles">Principles</a>
+        <a href="#about">About</a>
       </nav>
     </header>
 
     <main id="main" tabindex="-1">
-      <section id="top" class="hero section-shell">
-        <div class="hero-kicker reveal">
-          <span class="pulse" aria-hidden="true"></span>
-          Independent technology lab
+      <section id="top" class="company section-shell">
+        <div class="company-head">
+          <h1>Research tools that keep your work yours.</h1>
+          <p class="lead">Dami Labs makes software for people who read, organize and write research. We build for privacy first and use as little AI as the job allows.</p>
         </div>
+        <div id="products" class="products">
+          <a class="product pg" href="#proof-garden">
+            <span class="product-text"><strong>Proof Garden</strong><span>Read scientific papers comfortably on your phone.</span><em>Coming soon to Android and iOS</em></span>
+            <span class="product-shot"><img src="assets/reader-proof-garden.webp" width="780" height="1600" alt="" /></span>
+          </a>
+          <a class="product api" href="#reflow-api">
+            <span class="product-text"><strong>Reflow API</strong><span>Turn paper PDFs into structured text, for publishers, libraries and software teams.</span><em>Planned</em></span>
+            <span class="motif lines" aria-hidden="true"><i></i><i></i><b></b><i></i><i></i></span>
+          </a>
+          <a class="product local" href="#local-ai">
+            <span class="product-text"><strong>Local AI for labs</strong><span>Organize research and write articles with AI on your institute’s own server.</span><em>Planned</em></span>
+            <span class="motif rack" aria-hidden="true"><i></i><i></i><i></i></span>
+          </a>
+        </div>
+      </section>
 
-        <div class="hero-layout">
-          <div class="hero-content">
-            <h1 class="hero-title reveal">
-              Building useful
-              <span class="accent-word">intelligence.</span>
-            </h1>
-
-            <div class="hero-bottom reveal">
-              <p class="hero-copy">
-                We turn questions into thoughtful AI systems and digital products.
-                Built to make complex work clearer, and people more capable.
-              </p>
-            </div>
-            <div class="hero-actions reveal">
-              <a class="button-primary" href="#work">Explore our focus <span aria-hidden="true">↘</span></a>
-            </div>
+      <div class="garden">
+        <section id="proof-garden" class="section-shell feature">
+          <div>
+            <p class="product-name"><img src="assets/proof-garden-icon.png" alt="" width="44" height="44" /> Proof Garden</p>
+            <h2>Read papers, not PDFs</h2>
+            <p class="lead">Our first product rebuilds a scientific PDF as text that fits your phone.</p>
+            <dl class="facts">
+              <div><dt>For reading</dt><dd>Figures and citations open over the text, so you keep your place. Papers you import open offline.</dd></div>
+              <div><dt>For research</dt><dd>Turn highlights into claims and evidence, weigh them for or against your question, and export them with their pages.</dd></div>
+            </dl>
+            <p class="actions"><a class="button-primary" href="proof-garden/">Explore Proof Garden</a><span class="soon">Coming soon to Android and iOS</span></p>
           </div>
-          <div class="lab-visual reveal" role="img" aria-label="Our process: research, prototype, build, and learn. Useful intelligence at the center.">
-            <div class="visual-label"><span class="pulse" aria-hidden="true"></span> The Dami Labs approach <span>Fig. 01</span></div>
-            <svg viewBox="0 0 480 450" fill="none" aria-hidden="true">
-              <defs>
-                <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#394039" /></pattern>
-                <radialGradient id="glow"><stop stop-color="#c8ff3d" stop-opacity=".12"/><stop offset="1" stop-color="#c8ff3d" stop-opacity="0"/></radialGradient>
-              </defs>
-              <rect width="480" height="450" fill="url(#dots)"/>
-              <circle cx="240" cy="225" r="205" fill="url(#glow)"/>
-              <circle cx="240" cy="225" r="155" stroke="#46513a" stroke-dasharray="3 7"/>
-              <ellipse cx="240" cy="225" rx="185" ry="76" transform="rotate(-45 240 225)" stroke="#7e9b48"/>
-              <ellipse cx="240" cy="225" rx="185" ry="76" transform="rotate(45 240 225)" stroke="#7e9b48"/>
-              <circle cx="240" cy="225" r="69" fill="#171e14" stroke="#c8ff3d"/>
-              <g fill="#f1efe9" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="19"><text x="240" y="220">Useful</text><text x="240" y="245">intelligence</text></g>
-              <g fill="#c8ff3d"><circle cx="130" cy="116" r="5"/><circle cx="350" cy="116" r="5"/><circle cx="350" cy="334" r="5"/><circle cx="130" cy="334" r="5"/></g>
-              <g fill="#b8b8b2" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1"><text x="120" y="91">01 / RESEARCH</text><text x="360" y="91">02 / PROTOTYPE</text><text x="360" y="366">03 / BUILD</text><text x="120" y="366">04 / LEARN</text></g>
-            </svg>
-            <div class="visual-caption"><span>From possibility to practical.</span><span aria-hidden="true">↗</span></div>
+          <figure class="compare" style="--at: 50%">
+          <div class="phone">
+            <img src="assets/reader-proof-garden.webp" width="780" height="1600" alt="The abstract of a paper in Proof Garden, in large text with three coloured highlights" />
+            <img class="compare-pdf" src="assets/reader-pdf.webp" width="780" height="1600" alt="The same page as a PDF on a phone, with text too small to read" />
+            <span class="compare-line" aria-hidden="true"></span>
+            <input type="range" min="0" max="100" value="50" aria-label="Compare the PDF with Proof Garden" />
           </div>
-        </div>
-        <div class="hero-meta">
-          <span>AI systems. Human possibilities.</span>
-          <a href="#about">Get to know the lab <span aria-hidden="true">↓</span></a>
+          <figcaption><span>PDF</span><span>Proof Garden</span><span class="hint">Drag to compare the same paper</span></figcaption>
+        </figure>
+          <p class="credit">Shown: Salfer et al. (2020), <a href="https://doi.org/10.1371/journal.pcbi.1007962">PLOS Computational Biology</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, with sample highlights.</p>
+        </section>
+      </div>
+
+      <section id="next" class="section-shell next">
+        <h2>For institutions and software teams</h2>
+        <p class="lead">Two more products are planned. They bring the same care for papers and privacy to organizations.</p>
+
+        <article class="plan" id="reflow-api">
+          <div class="plan-copy">
+            <h3>Reflow API <span class="status">Planned</span></h3>
+            <p>The engine behind Proof Garden, for publishers, libraries and research software. Send a paper’s PDF and get back its structure: sections, figures and their panels, equations, tables and references.</p>
+            <p>Each part will point back to its place on the original page, and uncertain parts will be marked as uncertain. How files are handled will be set out in full before launch.</p>
+          </div>
+          <div class="flow" role="img" aria-label="A PDF page goes in; sections, figures, equations, tables and references come out, each with its page.">
+            <div class="sheet"><i></i><i></i><b></b><i></i><i></i><i></i></div>
+            <svg viewBox="0 0 60 24" aria-hidden="true"><path d="M2 12h52M46 4l9 8-9 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            <ul><li>Section <em>p. 1</em></li><li>Figure 1, five panels <em>p. 5</em></li><li>Equation 1 <em>p. 8</em></li><li>Table 1 <em>uncertain</em></li><li>References <em>59</em></li></ul>
+          </div>
+        </article>
+
+        <article class="plan" id="local-ai">
+          <div class="plan-copy">
+            <h3>Local AI for labs <span class="status">Planned</span></h3>
+            <p>Help with organizing a lab’s papers, figures and notes, and with writing articles from them. It will run on a server your institute owns, using several local models that can work with both text and images.</p>
+            <p>Your material and drafts won’t be sent to us or to a cloud AI service. Researchers decide what goes into the article.</p>
+          </div>
+          <div class="lab" role="img" aria-label="Papers, figures, notes and drafts connect to local AI models on a server inside the institute. Nothing crosses to the cloud.">
+            <p>Inside your institute</p>
+            <div class="lab-in"><span>Papers</span><span>Figures</span><span>Notes</span></div>
+            <div class="lab-server"><strong>Your server</strong><span>Local text and image models</span></div>
+            <div class="lab-in"><span>Organized library</span><span>Article drafts</span></div>
+          </div>
+        </article>
+        <p class="contact">Interested in either for your organization? Write to <a class="link" href="mailto:support@damilabs.com">support@damilabs.com</a>.</p>
+      </section>
+
+      <section id="principles" class="section-shell rules">
+        <h2>The rules every product follows</h2>
+        <div class="rule-grid">
+          <article><h3>Your work stays yours</h3><p>Papers, notes and drafts belong to the people who made them. We design each product so that we need to see as little as possible, or nothing.</p></article>
+          <article><h3>As little AI as the job allows</h3><p>Proof Garden uses none. Where AI does help, as in organizing and writing, it will run on machines you own.</p></article>
+          <article><h3>The source stays in view</h3><p>A tool that rebuilds a paper can get things wrong. So the original page is always there to check against.</p></article>
         </div>
       </section>
 
-      <section id="about" class="statement section-shell">
-        <h2 class="section-index reveal">01 / About</h2>
-        <div class="statement-copy reveal">
-          <p>
-            We start with questions, not trends. Then we research, prototype, and build until an idea
-            becomes something people can actually use.
-          </p>
-          <p class="statement-note">
-            Our work sits where artificial intelligence, product design, and real-world needs meet.
-          </p>
+      <section id="about" class="section-shell about">
+        <h2>About Dami Labs</h2>
+        <div class="about-copy">
+          <p class="lead">We are an independent technology lab, founded in 2025 and based in Seoul. We start with a question from real research work, build something small, and improve it with the people who use it.</p>
+          <p><a class="link" href="mailto:support@damilabs.com">support@damilabs.com</a></p>
         </div>
-      </section>
-
-      <section id="work" class="focus section-shell">
-        <div class="section-heading reveal">
-          <div class="section-index">02 / Focus</div>
-          <h2>What we explore</h2>
-        </div>
-
-        <div class="focus-list">
-          <article class="focus-item reveal">
-            <span class="focus-number">01</span>
-            <div>
-              <h3>Applied AI</h3>
-              <p>Turning emerging capabilities into dependable tools for meaningful, everyday work.</p>
-            </div>
-            <span class="focus-symbol" aria-hidden="true">AI</span>
-          </article>
-
-          <article class="focus-item reveal">
-            <span class="focus-number">02</span>
-            <div>
-              <h3>Human-centered systems</h3>
-              <p>Designing technology around judgment, trust, accessibility, and human agency.</p>
-            </div>
-            <span class="focus-symbol" aria-hidden="true">H</span>
-          </article>
-
-          <article class="focus-item reveal">
-            <span class="focus-number">03</span>
-            <div>
-              <h3>Experiments to products</h3>
-              <p>Moving from an ambitious premise to a focused prototype, then learning in the open.</p>
-            </div>
-            <span class="focus-symbol" aria-hidden="true">→</span>
-          </article>
-        </div>
-
-      </section>
-
-      <section id="principles" class="principles section-shell">
-        <div class="section-heading reveal">
-          <div class="section-index">03 / Principles</div>
-          <h2>How we build</h2>
-        </div>
-
-        <div class="principle-grid">
-          <article class="principle-card reveal">
-            <span>01</span>
-            <h3>Useful over impressive</h3>
-            <p>A product earns attention by solving the right problem, not by performing complexity.</p>
-          </article>
-          <article class="principle-card reveal">
-            <span>02</span>
-            <h3>Clarity creates trust</h3>
-            <p>People should understand what a system does, why it matters, and where its limits are.</p>
-          </article>
-          <article class="principle-card reveal">
-            <span>03</span>
-            <h3>Make, test, learn</h3>
-            <p>We reduce uncertainty by building tangible things and putting them in front of people.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="closing section-shell">
-        <p class="closing-label reveal">Dami Labs / Founded in 2025 · Seoul · Connected globally</p>
-        <h2 class="reveal">The next useful thing<br />starts as a question.</h2>
       </section>
     </main>
 
